@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.ipynb_checkpoints/
+*.pbix
+*.twbx
+.DS_Store
+Thumbs.db
